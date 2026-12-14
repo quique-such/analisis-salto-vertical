@@ -3,7 +3,7 @@ import os
 import pandas  # para cargar los ficheros excel 
 import matplotlib.pyplot as plt
 from scipy.signal import savgol_filter as sf
-from scipy.integrate import cumtrapz
+from scipy.integrate import cumulative_trapezoid
 
 
 # COLORES
@@ -79,7 +79,7 @@ a_saltador, fuerza = fuerza_salto (a_filtrada, gravedad, masa)
 
 # integrales
 def primitivaNumerica (variable, tiempo, y0):
-    return cumtrapz(variable,x=tiempo,initial=y0)
+    return cumulative_trapezoid(variable,x=tiempo,initial=y0)
 
 # velocidad salto
 def velocidad_salto (a_saltador, t_recortado):
