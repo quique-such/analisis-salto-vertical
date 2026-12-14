@@ -28,7 +28,7 @@ La altura sale de la velocidad de despegue (h = v² / 2g), así que depende de q
 ## Cómo ejecutarlo
 
 ```bash
-pip install numpy pandas matplotlib openpyxl "scipy<1.14"
+pip install numpy pandas matplotlib openpyxl scipy
 python física.py
 ```
 
