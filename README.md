@@ -14,7 +14,7 @@ Calcula la altura, la fuerza, la velocidad y la potencia de un salto vertical a 
 
 ## Resultados
 
-Con el salto de `quique.xlsx` y una masa de 60 kg, el script da:
+Con el salto de `quique.xlsx` y una masa de 60 kg, el script imprime la velocidad de despegue y la altura. La fuerza y la potencia máximas son los picos de sus curvas:
 
 | Medida | Valor |
 |---|---|
@@ -23,7 +23,7 @@ Con el salto de `quique.xlsx` y una masa de 60 kg, el script da:
 | Fuerza máxima de las piernas | 1.498 N, unas 2,5 veces el peso |
 | Potencia máxima | 4.224 W, unos 70 W por kilo |
 
-La altura sale de la velocidad de despegue (h = v² / 2g), así que depende de que la integración de la aceleración no acumule error. Las gráficas de arriba muestran cada paso: la aceleración, la velocidad, la fuerza y la potencia a lo largo del salto.
+La altura sale de la velocidad de despegue (h = v² / 2g), así que depende de que la integración de la aceleración no acumule error.
 
 ## Cómo ejecutarlo
 
@@ -41,6 +41,7 @@ El fichero de datos y la masa del saltador se cambian al principio del script (`
 | `física.py` | Análisis completo y generación de gráficas |
 | `quique.xlsx` | Medidas de un salto (tiempo y aceleración en los tres ejes) |
 | `*.png` | Gráficas generadas: aceleración, señal suavizada, fuerza, velocidad y potencia |
+| `docs/` | Imagen de cabecera, montada con las gráficas del script |
 
 ---
 
